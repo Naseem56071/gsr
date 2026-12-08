@@ -449,7 +449,7 @@ header.sticky-top.header-scrolled {
   background-color: var(--accent-orange);
   color: #ffffff;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(255, 121, 0, 0.45);
+  /* box-shadow: 0 6px 20px rgba(255, 121, 0, 0.45); */
 }
 
 .header-cta-orange i {
