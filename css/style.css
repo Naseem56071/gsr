@@ -1071,7 +1071,7 @@ header.sticky-top.header-scrolled {
   color: #ffffff;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(255, 121, 0, 0.48);
-  border-color: var(--brand-orange-hover);
+  border-color: var(--accent-orange);
 }
 
 .btn-ref-cta:hover i {
