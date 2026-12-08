@@ -2159,7 +2159,7 @@ header.sticky-top.header-scrolled {
   border-radius: 8px;
   background: var(--navy-900);
   border: 1px solid var(--gold-400);
-  color: var(--gold-300);
+  color: #ffff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2178,8 +2178,9 @@ header.sticky-top.header-scrolled {
 }
 
 .back-to-top:hover {
-  background: var(--gold-500);
-  color: var(--navy-950);
+  /* background: var(--gold-500); */
+  background: var(--accent-orange);
+  color: #fff;
   transform: translateY(-3px);
   box-shadow: 0 6px 20px var(--gold-glow);
 }
