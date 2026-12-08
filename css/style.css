@@ -2158,7 +2158,7 @@ header.sticky-top.header-scrolled {
   height: 44px;
   border-radius: 8px;
   background: var(--navy-900);
-  border: 1px solid var(--gold-400);
+  border: 1px solid var(--accent-orange);
   color: #ffff;
   display: flex;
   align-items: center;
