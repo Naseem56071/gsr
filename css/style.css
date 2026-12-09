@@ -467,7 +467,7 @@ header.sticky-top.header-scrolled {
 .hero-section {
   position: relative;
   /* min-height: clamp(600px, 48vw, 740px); */
-  background-image: url('../assets/images/hero-desktop.webp');
+  background-image: url('../assets/images/gsr-hero-bg.webp');
   background-position: right bottom;
   background-size: cover;
   background-repeat: no-repeat;
@@ -664,7 +664,7 @@ header.sticky-top.header-scrolled {
 
   .hero-section {
     min-height: auto;
-    background-image: url('../assets/images/hero-mobile.webp');
+    background-image: url('../assets/images/gsr_mobile_harbor.webp');
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
